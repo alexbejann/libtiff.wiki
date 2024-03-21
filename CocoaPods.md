@@ -42,12 +42,12 @@ _Note: I decided to no use libport in the end even though I created the podspec 
 
 lint locally:
 
-```pod lib lint libtiff.podspec```
+```pod lib lint libtiff.podspec  --use-libraries --allow-warnings```
 
 lint release:
 
-```pod spec lint libtiff.podspec```
+```pod spec lint libtiff.podspec  --use-libraries --allow-warnings```
 
 deploy to trunk:
 
-```pod trunk push libtiff.podspec```
+```pod trunk push libtiff.podspec  --use-libraries --allow-warnings```
